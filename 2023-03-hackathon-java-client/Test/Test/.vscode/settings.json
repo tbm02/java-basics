@@ -1,0 +1,27 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/lib/usb-api-1.0.2.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/lib/usb4java-javax-1.3.0.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/usb4java-1.3.0.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-win32-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-win32-x86.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-linux-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-linux-x86.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-linux-arm.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-linux-aarch64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/libusb4java-1.3.0-darwin-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/commons-lang3-3.8.1.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/usb4java-1.3.0.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-win32-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-win32-x86.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-linux-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-linux-x86.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-linux-arm.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-linux-aarch64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/libusb4java-1.3.0-darwin-x86-64.jar",
+        "/home/tarun/Downloads/usb4java-javax-1.3.0/new/commons-lang3-3.8.1.jar"
+    ]
+}
